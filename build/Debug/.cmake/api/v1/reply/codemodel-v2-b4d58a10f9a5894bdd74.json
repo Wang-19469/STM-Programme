@@ -78,14 +78,14 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "STM32_Drivers::@768a070a0fe75716b479",
-					"jsonFile" : "target-STM32_Drivers-Debug-e747dc8682b8fa5575d6.json",
+					"jsonFile" : "target-STM32_Drivers-Debug-acdd859b76eca01ef914.json",
 					"name" : "STM32_Drivers",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 0,
 					"id" : "Test::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Test-Debug-af92d0c4374f6a02826f.json",
+					"jsonFile" : "target-Test-Debug-975738b8c49d83d390f7.json",
 					"name" : "Test",
 					"projectIndex" : 0
 				}
