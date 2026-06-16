@@ -31,6 +31,15 @@
 #ifndef ARM_CACHEL1_ARMV7_H
 #define ARM_CACHEL1_ARMV7_H
 
+/* Define __STATIC_FORCEINLINE if not provided by CMSIS / compiler headers */
+#ifndef __STATIC_FORCEINLINE
+#  if defined(__GNUC__) || defined(__clang__)
+#    define __STATIC_FORCEINLINE static inline __attribute__((always_inline))
+#  else
+#    define __STATIC_FORCEINLINE static __inline
+#  endif
+#endif
+
 /**
   \ingroup  CMSIS_Core_FunctionInterface
   \defgroup CMSIS_Core_CacheFunctions Cache Functions
@@ -53,7 +62,8 @@
 /**
   \brief   Enable I-Cache
   \details Turns on I-Cache
-  */
+ */
+
 __STATIC_FORCEINLINE void SCB_EnableICache (void)
 {
   #if defined (__ICACHE_PRESENT) && (__ICACHE_PRESENT == 1U)
