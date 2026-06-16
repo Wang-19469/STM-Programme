@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projekte/00_Projekte_2023/10_Entwicklung/STM Programm/Test/build/Debug/cmake_install.cmake",
+		"C:/Projekte/00_Projekte_2023/10_Entwicklung/STM Programm/Test/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
